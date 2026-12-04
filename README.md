@@ -41,9 +41,7 @@ Download "purple-desktop-complete.ps1" from this repository and save it in your 
 
 Step 2 — Add your wallpaper
 
-Save your preferred wallpaper in your Downloads folder with this exact filename:
-
-"cooll.png"
+Make sure the wallpaper is saved as "cooll.png" and is in the downloads folder 
 
 Step 3 — Run VIOLET
 
